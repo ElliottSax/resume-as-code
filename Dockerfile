@@ -6,9 +6,9 @@
 # Base images are pinned by digest. Dependabot proposes digest bumps as PRs,
 # so an upstream change never reaches the image without passing the pipeline.
 
-ARG GO_VERSION=1.27.4
+ARG GO_VERSION=1.27.5
 
-FROM --platform=$BUILDPLATFORM golang:${GO_VERSION}-alpine@sha256:70bd7ddea8b6cbe5d6943cde279d6b67feb10cc924fb9100d1d8757c1575b280 AS build
+FROM --platform=$BUILDPLATFORM golang:${GO_VERSION}-alpine@sha256:8a75a689dd0c842764e6df05ff6d8a06fd2c2824f3668352f747bef28e6b39fa AS build
 WORKDIR /src
 
 # Download modules in their own layer so code edits don't refetch them.
