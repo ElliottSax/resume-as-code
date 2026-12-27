@@ -3,7 +3,7 @@
 # Every line here should be something you can talk about for five minutes.
 
 name: Elliott Saxton
-headline: Senior Operations Analyst moving into DevOps & Site Reliability Engineering
+headline: Operations specialist moving into DevOps & Site Reliability Engineering
 location: Minneapolis, MN
 summary: >-
   Nearly fourteen years in operations where a missed window costs money:
@@ -75,15 +75,15 @@ projects:
 experience:
   - company: Target Corporation
     location: Brooklyn Park, MN
-    title: Senior Operations Analyst / Senior Specialist
+    title: Senior Gift Card Specialist
     start: "2018-08"
-    end: present
+    end: "2026-07"
     highlights:
-      - Run operational workflows across Salesforce, Power Apps, Base24 and GiftCard Red
-      - Consistently meet or exceed performance, quality and service-level metrics through disciplined tracking and process management
-      - Troubleshoot operational bottlenecks with external vendors (Blackhawk Network, InComm) and drive issues to resolution
-      - Analyze workflow data to find recurring friction points and recommend system enhancements
-      - Onboard and train new team members through the Peer Onboarding Program, standardizing how the work gets done
+      - Ran operational workflows across Salesforce, Power Apps, Base24 and GiftCard Red
+      - Consistently met or exceeded performance, quality and service-level metrics through disciplined tracking and process management
+      - Troubleshot operational bottlenecks with external vendors (Blackhawk Network, InComm) and drove issues to resolution
+      - Analyzed workflow data to find recurring friction points and recommended system enhancements
+      - Onboarded and trained new team members through the Peer Onboarding Program, standardizing how the work gets done
   - company: SuperValu, Inc.
     location: Hopkins, MN
     title: Operations & Logistics Specialist
